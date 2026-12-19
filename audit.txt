@@ -1,0 +1,5 @@
+'Dyadic.lift_tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic.A402341' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic.arbitrary_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
